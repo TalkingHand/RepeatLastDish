@@ -1,6 +1,6 @@
 version=1
 id=3837665530
-title=[42.22.2] Repeat Last Dish
+title=[42.23.0] Repeat Last Dish
 description=Making the same salad or stir-fry again means picking every ingredient by hand once more. Repeat Last Dish remembers the ingredients of your last dish, in order, and makes it again from a right-click on an empty bowl or pan. It can also cook a dish from the food that goes off first.
 description=
 description=[b]Rotten food is never used.[/b]

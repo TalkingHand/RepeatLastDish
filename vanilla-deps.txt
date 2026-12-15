@@ -1,5 +1,5 @@
 # RepeatLastDish: vanilla dependencies (format: _guide/README.md §9)
-# checked: 42.22.2 (single player pzt 2026-11-14, 108 PASS + 1 test expectation fixed (0.1.3 cook what spoils first); 2026-11-11, 61 PASS incl. simulated MP order, spice, submenu; real multiplayer checked by user for 0.1.1 recording)
+# checked: 42.23.0 (single player pzt run 131330, combined client _alltest, 2026-12-15: 109 PASS, 0 FAIL; static: vanilla diff 42.22.2→42.23.0, Java patch bytecode, precheck). Before: 42.22.2 (single player pzt 2026-11-14, 108 PASS + 1 test expectation fixed (0.1.3 cook what spoils first); 2026-11-11, 61 PASS incl. simulated MP order, spice, submenu; real multiplayer checked by user for 0.1.1 recording)
 #
 # kind	target	note
 
